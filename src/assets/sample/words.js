@@ -1,38 +1,71 @@
-// 内置示例词表：少量自编 / 公开常见词汇，保证首次打开可演示。
+// 内置示例词表：自编高频核心词，保证首次打开可演示；不收录受版权保护的教材原文。
+// 字段约定见 docs/数据结构说明.md。
 export const sampleWords = [
-  {
-    level: 'CET4',
-    word: 'abandon',
-    phonetic: '/əˈbændən/',
-    meaning: 'v. 放弃；遗弃',
-    example: 'They had to abandon the plan due to bad weather.'
-  },
-  {
-    level: 'CET4',
-    word: 'benefit',
-    phonetic: '/ˈbenɪfɪt/',
-    meaning: 'n. 益处；v. 使受益',
-    example: 'Regular exercise benefits both body and mind.'
-  },
-  {
-    level: 'CET4',
-    word: 'concentrate',
-    phonetic: '/ˈkɒnsntreɪt/',
-    meaning: 'v. 集中（注意力）；专注',
-    example: 'It is hard to concentrate in a noisy room.'
-  },
-  {
-    level: 'CET6',
-    word: 'coherent',
-    phonetic: '/kəʊˈhɪərənt/',
-    meaning: 'adj. 连贯的；条理清楚的',
-    example: 'She gave a coherent and convincing argument.'
-  },
-  {
-    level: 'CET6',
-    word: 'dilemma',
-    phonetic: '/dɪˈlemə/',
-    meaning: 'n. 两难困境',
-    example: 'He faced the dilemma of choosing career or further study.'
-  }
+  // ---- CET-4 ----
+  { level: 'CET4', word: 'abandon', phonetic: '/əˈbændən/', meaning: 'v. 放弃；抛弃；舍弃', example: 'They had to abandon the plan due to the heavy snow.' },
+  { level: 'CET4', word: 'absorb', phonetic: '/əbˈzɔːb/', meaning: 'v. 吸收；使全神贯注', example: 'Plants absorb carbon dioxide from the air.' },
+  { level: 'CET4', word: 'abundant', phonetic: '/əˈbʌndənt/', meaning: 'adj. 丰富的；充裕的', example: 'The region is abundant in natural resources.' },
+  { level: 'CET4', word: 'access', phonetic: '/ˈækses/', meaning: 'n. 通道；使用权；v. 访问', example: 'Students have free access to the online library.' },
+  { level: 'CET4', word: 'accomplish', phonetic: '/əˈkʌmplɪʃ/', meaning: 'v. 完成；实现（目标）', example: 'She accomplished her goal of running a marathon.' },
+  { level: 'CET4', word: 'accurate', phonetic: '/ˈækjərət/', meaning: 'adj. 精确的；准确的', example: 'The report must be accurate and up to date.' },
+  { level: 'CET4', word: 'acquire', phonetic: '/əˈkwaɪə(r)/', meaning: 'v. 获得；习得（技能/语言）', example: 'Children acquire language more easily than adults.' },
+  { level: 'CET4', word: 'adapt', phonetic: '/əˈdæpt/', meaning: 'v. 适应；改编', example: 'It took her a while to adapt to campus life.' },
+  { level: 'CET4', word: 'adequate', phonetic: '/ˈædɪkwət/', meaning: 'adj. 足够的；适当的', example: 'The food supply is adequate for the winter.' },
+  { level: 'CET4', word: 'adjust', phonetic: '/əˈdʒʌst/', meaning: 'v. 调整；校准；适应', example: 'You can adjust the volume on the remote control.' },
+  { level: 'CET4', word: 'admire', phonetic: '/ədˈmaɪə(r)/', meaning: 'v. 钦佩；欣赏', example: 'I admire her courage in speaking up.' },
+  { level: 'CET4', word: 'admit', phonetic: '/ədˈmɪt/', meaning: 'v. 承认；准许进入', example: 'He admitted that he had made a mistake.' },
+  { level: 'CET4', word: 'adopt', phonetic: '/əˈdɒpt/', meaning: 'v. 采用；收养；采纳', example: 'The school adopted a new teaching method.' },
+  { level: 'CET4', word: 'afford', phonetic: '/əˈfɔːd/', meaning: 'v. 买得起；承担得起（后果）', example: 'Many students cannot afford a new laptop.' },
+  { level: 'CET4', word: 'ambition', phonetic: '/æmˈbɪʃn/', meaning: 'n. 雄心；抱负；野心', example: 'Her ambition is to become a doctor.' },
+  { level: 'CET4', word: 'analyze', phonetic: '/ˈænəlaɪz/', meaning: 'v. 分析；解析', example: 'We need to analyze the data before drawing conclusions.' },
+  { level: 'CET4', word: 'anxious', phonetic: '/ˈæŋkʃəs/', meaning: 'adj. 焦虑的；渴望的', example: 'She felt anxious about the final examination.' },
+  { level: 'CET4', word: 'appreciate', phonetic: '/əˈpriːʃieɪt/', meaning: 'v. 欣赏；感激；理解', example: 'I really appreciate your help with the report.' },
+  { level: 'CET4', word: 'approach', phonetic: '/əˈprəʊtʃ/', meaning: 'v. 接近；n. 方法；途径', example: 'We need a new approach to the problem.' },
+  { level: 'CET4', word: 'appropriate', phonetic: '/əˈprəʊpriət/', meaning: 'adj. 适当的；合适的', example: 'Wear appropriate clothes for the interview.' },
+  { level: 'CET4', word: 'arrange', phonetic: '/əˈreɪndʒ/', meaning: 'v. 安排；整理；布置', example: 'I will arrange a meeting with the tutor.' },
+  { level: 'CET4', word: 'aspect', phonetic: '/ˈæspekt/', meaning: 'n. 方面；层面', example: 'Every aspect of the plan was discussed.' },
+  { level: 'CET4', word: 'assess', phonetic: '/əˈses/', meaning: 'v. 评估；评定', example: 'Teachers assess students\' progress each term.' },
+  { level: 'CET4', word: 'assist', phonetic: '/əˈsɪst/', meaning: 'v. 协助；帮助', example: 'Two volunteers assisted the old man across the street.' },
+  { level: 'CET4', word: 'assume', phonetic: '/əˈsjuːm/', meaning: 'v. 假定；认为；承担', example: 'We cannot assume that everyone agrees with us.' },
+  { level: 'CET4', word: 'attitude', phonetic: '/ˈætɪtjuːd/', meaning: 'n. 态度；看法', example: 'A positive attitude helps you overcome difficulties.' },
+  { level: 'CET4', word: 'attract', phonetic: '/əˈtrækt/', meaning: 'v. 吸引；引起注意', example: 'The exhibition attracted thousands of visitors.' },
+  { level: 'CET4', word: 'available', phonetic: '/əˈveɪləbl/', meaning: 'adj. 可获得的；有空的；可用的', example: 'The ticket is available at the front desk.' },
+  { level: 'CET4', word: 'avoid', phonetic: '/əˈvɔɪd/', meaning: 'v. 避免；避开', example: 'Try to avoid making the same mistakes again.' },
+  { level: 'CET4', word: 'aware', phonetic: '/əˈweə(r)/', meaning: 'adj. 意识到的；知道的', example: 'Most students are aware of the environmental issue.' },
+  { level: 'CET4', word: 'benefit', phonetic: '/ˈbenɪfɪt/', meaning: 'n. 益处；v. 使受益', example: 'Regular exercise benefits both body and mind.' },
+  { level: 'CET4', word: 'concentrate', phonetic: '/ˈkɒnsntreɪt/', meaning: 'v. 集中（注意力）；专注', example: 'It is hard to concentrate in a noisy room.' },
+
+  // ---- CET-6 ----
+  { level: 'CET6', word: 'acknowledge', phonetic: '/əkˈnɒlɪdʒ/', meaning: 'v. 承认；答谢；确认收到', example: 'He acknowledged that the project was behind schedule.' },
+  { level: 'CET6', word: 'acute', phonetic: '/əˈkjuːt/', meaning: 'adj. 敏锐的；严重的；急性的', example: 'There is an acute shortage of affordable housing.' },
+  { level: 'CET6', word: 'adhere', phonetic: '/ədˈhɪə(r)/', meaning: 'v. 坚持；粘附；遵守', example: 'Members must adhere to the code of conduct.' },
+  { level: 'CET6', word: 'advocate', phonetic: '/ˈædvəkeɪt/', meaning: 'v. 提倡；n. 拥护者', example: 'Many experts advocate a balanced diet and regular exercise.' },
+  { level: 'CET6', word: 'allocate', phonetic: '/ˈæləkeɪt/', meaning: 'v. 分配；拨给（资金/时间）', example: 'The university allocated more funds to research labs.' },
+  { level: 'CET6', word: 'ambiguous', phonetic: '/æmˈbɪɡjuəs/', meaning: 'adj. 模棱两可的；含糊的', example: 'His answer was ambiguous and left us confused.' },
+  { level: 'CET6', word: 'anticipate', phonetic: '/ænˈtɪsɪpeɪt/', meaning: 'v. 预期；预料；期待', example: 'The team anticipated a rise in demand next quarter.' },
+  { level: 'CET6', word: 'arbitrary', phonetic: '/ˈɑːbɪtrəri/', meaning: 'adj. 任意的；武断的；专横的', example: 'The decision seemed arbitrary rather than reasonable.' },
+  { level: 'CET6', word: 'articulate', phonetic: '/ɑːˈtɪkjuleɪt/', meaning: 'v. 清楚表达；adj. 表达清晰的', example: 'She articulated her arguments with great clarity.' },
+  { level: 'CET6', word: 'ascertain', phonetic: '/ˌæsəˈteɪn/', meaning: 'v. 查明；确定；弄清', example: 'Police are trying to ascertain the cause of the fire.' },
+  { level: 'CET6', word: 'attribute', phonetic: '/əˈtrɪbjuːt/', meaning: 'v. 归因于；n. 属性', example: 'She attributed her success to hard work and teamwork.' },
+  { level: 'CET6', word: 'authentic', phonetic: '/ɔːˈθentɪk/', meaning: 'adj. 真实的；正宗的；可靠的', example: 'The restaurant serves authentic Sichuan food.' },
+  { level: 'CET6', word: 'breed', phonetic: '/briːd/', meaning: 'v. 繁殖；培育；n. 品种', example: 'Stress can breed anxiety and sleep problems.' },
+  { level: 'CET6', word: 'certify', phonetic: '/ˈsɜːtɪfaɪ/', meaning: 'v. 证明；颁发证书；核实', example: 'The products are certified to meet safety standards.' },
+  { level: 'CET6', word: 'coherent', phonetic: '/kəʊˈhɪərənt/', meaning: 'adj. 连贯的；条理清楚的；一致的', example: 'She gave a coherent and convincing argument.' },
+  { level: 'CET6', word: 'coincide', phonetic: '/ˌkəʊɪnˈsaɪd/', meaning: 'v. 同时发生；相符；重叠', example: 'Our visit coincided with the city festival.' },
+  { level: 'CET6', word: 'collaborate', phonetic: '/kəˈlæbəreɪt/', meaning: 'v. 合作；协作；合著', example: 'The two labs collaborated on the climate study.' },
+  { level: 'CET6', word: 'compensate', phonetic: '/ˈkɒmpenseɪt/', meaning: 'v. 补偿；弥补；赔偿', example: 'The company compensated workers for overtime.' },
+  { level: 'CET6', word: 'compile', phonetic: '/kəmˈpaɪl/', meaning: 'v. 编纂；汇编；编译', example: 'She compiled a list of reference books for the course.' },
+  { level: 'CET6', word: 'complement', phonetic: '/ˈkɒmplɪment/', meaning: 'v./n. 补充；使完善；补足物', example: 'The two strategies complement each other well.' },
+  { level: 'CET6', word: 'comprehensive', phonetic: '/ˌkɒmprɪˈhensɪv/', meaning: 'adj. 综合的；全面的；详尽的', example: 'The report provides a comprehensive review of the policy.' },
+  { level: 'CET6', word: 'compromise', phonetic: '/ˈkɒmprəmaɪz/', meaning: 'n./v. 妥协；折中；危及', example: 'After hours of discussion, both sides reached a compromise.' },
+  { level: 'CET6', word: 'constitute', phonetic: '/ˈkɒnstɪtjuːt/', meaning: 'v. 构成；组成；被视为', example: 'Women constitute nearly half of the student body.' },
+  { level: 'CET6', word: 'contemplate', phonetic: '/ˈkɒntəmpleɪt/', meaning: 'v. 沉思；仔细考虑；凝视', example: 'He contemplated taking a gap year before graduate school.' },
+  { level: 'CET6', word: 'controversy', phonetic: '/ˈkɒntrəvɜːsi/', meaning: 'n. 争议；争论', example: 'The new policy has caused considerable controversy.' },
+  { level: 'CET6', word: 'crucial', phonetic: '/ˈkruːʃl/', meaning: 'adj. 至关重要的；关键性的', example: 'Time management is crucial to exam preparation.' },
+  { level: 'CET6', word: 'deduce', phonetic: '/dɪˈdjuːs/', meaning: 'v. 推断；演绎；推论', example: 'From the evidence, we can deduce that he was absent.' },
+  { level: 'CET6', word: 'diminish', phonetic: '/dɪˈmɪnɪʃ/', meaning: 'v. 减少；降低；削弱', example: 'The pain gradually diminished after treatment.' },
+  { level: 'CET6', word: 'elaborate', phonetic: '/ɪˈlæbərət/', meaning: 'adj. 详尽的；v. 详述', example: 'Could you elaborate on your research plan?' },
+  { level: 'CET6', word: 'eligible', phonetic: '/ˈelɪdʒəbl/', meaning: 'adj. 符合条件的；合格的；有资格的', example: 'Only third-year students are eligible for the scholarship.' },
+  { level: 'CET6', word: 'empirical', phonetic: '/ɪmˈpɪrɪkl/', meaning: 'adj. 实证的；经验（主义）的', example: 'The theory lacks empirical evidence to support it.' },
+  { level: 'CET6', word: 'dilemma', phonetic: '/dɪˈlemə/', meaning: 'n. 两难困境', example: 'He faced the dilemma of choosing career or further study.' }
 ]
