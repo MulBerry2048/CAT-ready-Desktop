@@ -3,7 +3,7 @@
 - 记录编号：road/02-design/02-02-prd-architecture.md
 - 阶段：Define / Design
 - 状态：Validated
-- 关联 commit：<提交后回填>
+- 关联 commit：`b9cf83b`
 
 ## 输入内容
 
