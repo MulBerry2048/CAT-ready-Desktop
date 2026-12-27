@@ -1,0 +1,22 @@
+{
+  "name": "cat-ready-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "四六级（CET-4 / CET-6）备考 Web 桌面，本地优先前端应用",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "vue": "^3.4.38",
+    "vue-router": "^4.4.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.2",
+    "vite": "^5.4.2",
+    "vitest": "^2.0.5"
+  }
+}

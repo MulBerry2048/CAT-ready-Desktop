@@ -35,3 +35,7 @@ Thumbs.db
 *.ntvs*
 *.njsproj
 *.sln
+
+# 依赖锁定文件由本地 npm install 生成；当前远程提交经连接器内联暂不入库，
+# 已验证版本见 road/03-engineering/03-01-scaffold.md 与 docs/DEVELOPMENT.md
+package-lock.json
