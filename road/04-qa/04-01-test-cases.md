@@ -3,7 +3,7 @@
 - 记录编号：road/04-qa/04-01-test-cases.md
 - 阶段：Test
 - 状态：Validated
-- 关联 commit：<提交后回填>
+- 关联 commit：`f112c98`
 
 ## 输入内容
 
@@ -54,7 +54,7 @@
 
 | 编号 | 现象 | 原因 | 修复方式 | 关联 commit |
 |---|---|---|---|---|
-| BUG-01 | 测试报 `credentialsForExport is not a function` | 该函数位于 `security/credentialStore.js`，测试误从 `mask.js` 导入 | 修正测试导入来源；实现未改动 | <提交后回填> |
+| BUG-01 | 测试报 `credentialsForExport is not a function` | 该函数位于 `security/credentialStore.js`，测试误从 `mask.js` 导入 | 修正测试导入来源；实现未改动 | `f112c98` |
 
 ## 未覆盖与风险
 
