@@ -3,7 +3,7 @@
 - 记录编号：road/03-engineering/03-01-scaffold.md
 - 阶段：Engineering
 - 状态：Validated
-- 关联 commit：<提交后回填>
+- 关联 commit：`ca846d8`、`2b4c32f`、`5188fa3`、`39ff8f9`
 
 ## 输入内容
 
