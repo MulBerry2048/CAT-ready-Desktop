@@ -3,7 +3,7 @@
 - 记录编号：road/01-research/01-01-interview-answers.md
 - 阶段：Discover
 - 状态：Validated
-- 关联 commit：<提交后回填>
+- 关联 commit：`58dddc333d9954f9f17523a940568df3cd3018ff`
 
 ## 输入内容
 
