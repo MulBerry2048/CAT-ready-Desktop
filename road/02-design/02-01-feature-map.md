@@ -3,7 +3,7 @@
 - 记录编号：road/02-design/02-01-feature-map.md
 - 阶段：Define / Ideate
 - 状态：Validated
-- 关联 commit：<提交后回填>
+- 关联 commit：`b9cf83b`
 
 ## 调用工具
 
