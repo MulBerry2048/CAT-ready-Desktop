@@ -14,6 +14,10 @@
 - 13 条 vitest 自动化用例，覆盖判分、CSV、脱敏、存储与导出安全（`f112c98`）
 - 项目登记体系：根目录 `AGENTS.md` 规范与 `road/` 全流程记录（`631053f`）
 
+### Changed
+
+- README 目标人群对齐为通用备考人群；分支说明去除未实际配置的分支保护表述（`2d7fdd8`）
+
 ### Fixed
 
 - BUG-01：测试误用 `mask.js` 导入 `credentialsForExport`，改为从 `security/credentialStore.js` 导入；实现未改动（`f112c98`）
