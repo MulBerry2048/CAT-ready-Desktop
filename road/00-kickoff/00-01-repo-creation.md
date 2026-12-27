@@ -3,7 +3,7 @@
 - 记录编号：road/00-kickoff/00-01-repo-creation.md
 - 阶段：Kickoff
 - 状态：Validated
-- 关联 commit：<提交后回填>
+- 关联 commit：`631053fb7f564aaa74389c86f5be0bd66daee1d6`（项目初始化基线）、`9278020eab103a7c73a543054485468fd6d75edd`（GPL-3.0 许可证声明与拉取脚本）
 
 ## 输入内容
 
@@ -66,4 +66,4 @@
 - 真实路径：仓库根目录
 - 环境：git 2.34.1、Node v22.24.0、npm 10.9.9（Linux 工作环境）
 - 备注：本地 git 无远程推送凭据（环境 `GITHUB_TOKEN` 对 GitHub 校验为 Bad credentials，`gh` 未登录、无 SSH key）；远程提交统一经 GitHub OAuth 连接器完成，本地克隆作为工作副本。
-- 协议：GPL-3.0，许可证文本见 `LICENSE`。
+- 协议：GPL-3.0。远程 `LICENSE` 为许可证声明与免责条款；完整许可证文本由 `scripts/fetch-license.sh` 从 GNU 官方地址拉取。说明：连接器单文件内容需内联提交，长文本转义受限，故全文经脚本复现拉取，未内联进仓库。
