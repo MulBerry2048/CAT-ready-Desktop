@@ -36,4 +36,4 @@
 
 ## 协议
 
-[GPL-3.0](LICENSE)
+[GPL-3.0](LICENSE)。仓库内 `LICENSE` 为许可证声明与免责条款；完整许可证文本可运行 `bash scripts/fetch-license.sh` 从 GNU 官方地址拉取。
