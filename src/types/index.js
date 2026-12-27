@@ -24,6 +24,8 @@
  * @property {string} [answer] 客观题正确选项 / 答案
  * @property {string} [reference] 参考译文 / 范文
  * @property {string} [analysis] 解析
+ * @property {string} [transcript] 听力文稿
+ * @property {string} [passage] 阅读篇章
  * @property {string} source 内置 / imported / ai / public
  * @property {string} [sourceNote] 出处与抓取时间
  */
