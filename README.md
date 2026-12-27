@@ -29,6 +29,8 @@
 ## 文档索引
 
 - 使用说明：[`docs/USER-GUIDE.md`](docs/USER-GUIDE.md)
+- 备考方案（阶段日历 / 每日任务 / 错题复盘 / 阶段检测 / 动态调参）：[`docs/备考方案.md`](docs/备考方案.md)
+- 数据结构说明（词表 / 题库扩充指南）：[`docs/数据结构说明.md`](docs/数据结构说明.md)
 - 开发复现说明：[`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md)
 - 作品说明文档：[`docs/COMPETITION.md`](docs/COMPETITION.md)
 - 版本变更记录：[`CHANGELOG.md`](CHANGELOG.md)
